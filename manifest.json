@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "ANSI BBS Viewer",
+  "version": "0.1.0",
+  "description": "Muestra mensajes con arte ANSI de BBS (colores y posiciones) con un botón 'Modo ANSI' en la vista del mensaje.",
+  "author": "Fernando Toledo",
+  "homepage_url": "https://github.com/ftoledo/ansi-bbs-viewer",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "ansi-bbs-viewer@bbs.docksud.com.ar",
+      "strict_min_version": "128.0"
+    }
+  },
+  "background": {
+    "scripts": [
+      "lib/mime.js",
+      "background.js"
+    ]
+  },
+  "message_display_action": {
+    "default_title": "Ver el mensaje como arte ANSI/BBS",
+    "default_label": "Modo ANSI",
+    "default_icon": "icons/ansi.svg"
+  },
+  "icons": {
+    "64": "icons/ansi.svg"
+  },
+  "permissions": [
+    "messagesRead",
+    "messagesModify",
+    "scripting",
+    "menus",
+    "clipboardWrite",
+    "storage"
+  ]
+}
