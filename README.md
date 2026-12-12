@@ -11,6 +11,16 @@ ANSI de DOS/BBS. No hace ninguna detección automática: solo trabaja cuando se 
 - Opciones: zoom, charset (Auto / UTF-8 / CP437), columnas (80/132/160), iCE colors,
   copiar texto plano, guardar PNG.
 
+### Así se ve
+
+Un mensaje de FidoNet con arte ANSI, tal como lo muestra Thunderbird normalmente:
+
+![Mensaje con secuencias ANSI sin interpretar](docs/antes.png)
+
+El mismo mensaje después de apretar **Modo ANSI** (el botón que marca la flecha):
+
+![Mensaje mostrado en Modo ANSI](docs/despues.png)
+
 ## Soporte ANSI
 
 SGR (colores 16, 256 y truecolor, bold → color brillante, blink, inverse), movimiento de
